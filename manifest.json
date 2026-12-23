@@ -1,0 +1,22 @@
+
+{
+  "name": "QUBI Insurance Elite",
+  "short_name": "QUBI",
+  "description": "Unified Qatari Insurance Bureau Smart System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=QUBI&backgroundColor=4f46e5",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=QUBI&backgroundColor=4f46e5",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

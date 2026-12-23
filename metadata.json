@@ -1,0 +1,11 @@
+{
+  "name": " QUBI INSURANCE 666",
+  "description": "AI-Powered Bureau System with Face Recognition and Instant Voice Commands.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
